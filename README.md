@@ -59,12 +59,18 @@ AI-assisted interview preparation with mock interviews, personalised coaching an
 
 ## 04 / GitHub activity
 
+
+## GitHub Statistics
+
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Chintan616&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=93C5FD&amp;text_color=C9D1D9&amp;icon_color=93C5FD&amp;rank_icon=github" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chintan616&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=93C5FD&amp;text_color=C9D1D9" alt="Most used languages" />
-  <br/>
-  <img width="98%" src="https://streak-stats.demolab.com?user=Chintan616&amp;hide_border=true&amp;background=0D1117&amp;ring=93C5FD&amp;fire=93C5FD&amp;currStreakLabel=93C5FD&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="Contribution streak" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Chintan616&theme=github_dark" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Chintan616&theme=github_dark" />
 </div>
+
+<div align="center">
+  <img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chintan616&theme=github_dark" />
+</div>
+
 
 ---
 <div align="center">
