@@ -59,9 +59,6 @@ AI-assisted interview preparation with mock interviews, personalised coaching an
 
 ## 04 / GitHub activity
 
-
-## GitHub Statistics
-
 <div align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Chintan616&theme=github_dark" />
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Chintan616&theme=github_dark" />
